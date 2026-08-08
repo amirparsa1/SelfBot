@@ -1,0 +1,26 @@
+دستورات 
+اسم آپ پایتون بزارید
+saee
+
+
+
+
+اسم پوشه بزارید 
+
+saeed
+
+cd saeed
+
+
+بد 6 دستور کپی و ترمینال پیس کنید و اینتر نمیخواد و هرجا اسم دستور دیدن اجرا نشد اینتر بزنید
+
+
+pip install -r pips1.txt
+pip install -r pips2.txt
+pip install -r pips3.txt
+pip install APScheduler==3.10.0
+pip install pyrogram
+pip install googletrans
+
+python3 bot.py
+python3 helper.py
